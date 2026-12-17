@@ -55,7 +55,7 @@
     "@changesets/cli": "^2.31.0",
     "@types/node": "^22.0.0",
     "prettier": "^3.8.0",
-    "typescript": "^5.8.0",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.0"
   },
   "engines": {
